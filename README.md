@@ -104,3 +104,7 @@ hashSet.RemoveRange(list2);
 bool thisIsFalse = hashSet.Contains("A");
 bool thisIsAlsoFalse = hashSet.Contains("B");
 ```
+
+## License
+
+Distributed under the [Apache License, Version 2.0](LICENSE). Earlier versions retain their original licenses.
